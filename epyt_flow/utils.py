@@ -413,6 +413,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return .0098096296
         elif old_unit == EpanetConstants.EN_CMD:
             return .0004087346
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 35.314666212661
 
     elif new_unit_id == EpanetConstants.EN_GPM:
         if old_unit == EpanetConstants.EN_CFS:
@@ -433,6 +435,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return 4.4028675393
         elif old_unit == EpanetConstants.EN_CMD:
             return .1834528141
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 15850.3231
 
     elif new_unit_id == EpanetConstants.EN_MGD:
         if old_unit == EpanetConstants.EN_CFS:
@@ -453,6 +457,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return .0063401293
         elif old_unit == EpanetConstants.EN_CMD:
             return .0002641721
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 19.005343053041
 
     elif new_unit_id == EpanetConstants.EN_IMGD:
         if old_unit == EpanetConstants.EN_CFS:
@@ -473,6 +479,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return .005279262
         elif old_unit == EpanetConstants.EN_CMD:
             return .0002199692
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 22.824465227271
 
     elif new_unit_id == EpanetConstants.EN_AFD:
         if old_unit == EpanetConstants.EN_CFS:
@@ -493,6 +501,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return .0194571167
         elif old_unit == EpanetConstants.EN_CMD:
             return .0008107132
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 70.045339761
 
     elif new_unit_id == EpanetConstants.EN_LPS:
         if old_unit == EpanetConstants.EN_CFS:
@@ -513,6 +523,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return .2777777778
         elif old_unit == EpanetConstants.EN_CMD:
             return .0115740741
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 1000.
 
     elif new_unit_id == EpanetConstants.EN_LPM:
         if old_unit == EpanetConstants.EN_CFS:
@@ -533,6 +545,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return 16.666666667
         elif old_unit == EpanetConstants.EN_CMD:
             return 0.6944444444
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 60000.
 
     elif new_unit_id == EpanetConstants.EN_MLD:
         if old_unit == EpanetConstants.EN_CFS:
@@ -553,6 +567,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return .024
         elif old_unit == EpanetConstants.EN_CMD:
             return .00099999999999999
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 86.4
 
     elif new_unit_id == EpanetConstants.EN_CMH:
         if old_unit == EpanetConstants.EN_CFS:
@@ -573,6 +589,8 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return .227124707
         elif old_unit == EpanetConstants.EN_CMD:
             return 0.0416666667
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 3600.
 
     elif new_unit_id == EpanetConstants.EN_CMD:
         if old_unit == EpanetConstants.EN_CFS:
@@ -593,6 +611,30 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
             return 24
         elif old_unit == EpanetConstants.EN_GPM:
             return 5.450992969
+        elif old_unit == EpanetConstants.EN_CMS:
+            return 86400.
+
+    elif new_unit_id == EpanetConstants.EN_CMS:
+        if old_unit == EpanetConstants.EN_CFS:
+            return .028316847
+        elif old_unit == EpanetConstants.EN_GPM:
+            return .000063090196666667
+        elif old_unit == EpanetConstants.EN_MGD:
+            return .052616782407407
+        elif old_unit == EpanetConstants.EN_IMGD:
+            return .052616782407407
+        elif old_unit == EpanetConstants.EN_AFD:
+            return .014276410185185
+        elif old_unit == EpanetConstants.EN_LPS:
+            return .001
+        elif old_unit == EpanetConstants.EN_LPM:
+            return .0000166667
+        elif old_unit == EpanetConstants.EN_MLD:
+            return .0115740741
+        elif old_unit == EpanetConstants.EN_CMH:
+            return .0002778
+        elif old_unit == EpanetConstants.EN_CMD:
+            return .000011574074074074
 
 
 def time_points_to_one_hot_encoding(time_points: list[int], total_length: int) -> list[int]:
