@@ -5,7 +5,7 @@ from typing import Callable, Any
 import os
 import warnings
 import shutil
-from multiprocess import Pool, cpu_count
+from multiprocess import cpu_count, get_context
 import psutil
 
 from .scenario_config import ScenarioConfig
@@ -143,5 +143,5 @@ class ParallelScenarioSimulation():
         for scenario_idx, scenario in enumerate(scenarios):
             scenarios_task.append((scenario, scenario_idx, callback))
 
-        with Pool(processes=n_parallel_scenarios, maxtasksperchild=1) as pool:
+        with get_context("spawn").Pool(processes=n_parallel_scenarios, maxtasksperchild=1) as pool:
             return pool.starmap(_run_scenario_simulation, scenarios_task)
