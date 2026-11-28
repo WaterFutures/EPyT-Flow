@@ -10,3 +10,5 @@ recursive-exclude paper/ *
 recursive-exclude docs/ *
 recursive-exclude tests/ *
 recursive-exclude .github/ *
+global-exclude */__pycache__/*
+global-exclude *.pyc
