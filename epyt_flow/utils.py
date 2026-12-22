@@ -458,7 +458,7 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
         elif old_unit == EpanetConstants.EN_CMD:
             return .0002641721
         elif old_unit == EpanetConstants.EN_CMS:
-            return 19.005343053041
+            return 22.824465323744
 
     elif new_unit_id == EpanetConstants.EN_IMGD:
         if old_unit == EpanetConstants.EN_CFS:
@@ -480,7 +480,7 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
         elif old_unit == EpanetConstants.EN_CMD:
             return .0002199692
         elif old_unit == EpanetConstants.EN_CMS:
-            return 22.824465227271
+            return 19.005343053041
 
     elif new_unit_id == EpanetConstants.EN_AFD:
         if old_unit == EpanetConstants.EN_CFS:
@@ -620,7 +620,7 @@ def _get_flow_convert_factor(new_unit_id: int, old_unit: int) -> float:
         elif old_unit == EpanetConstants.EN_GPM:
             return .000063090196666667
         elif old_unit == EpanetConstants.EN_MGD:
-            return .052616782407407
+            return .043812636388889
         elif old_unit == EpanetConstants.EN_IMGD:
             return .052616782407407
         elif old_unit == EpanetConstants.EN_AFD:
