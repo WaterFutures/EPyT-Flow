@@ -304,11 +304,11 @@ def load_data(return_test_scenario: bool, download_dir: str = None, return_X_y: 
     """
     # Download data files if necessary
     if return_test_scenario is True:
-        url_data = "https://zenodo.org/records/4017659/files/2018_SCADA.xlsx?download=1"
-        f_in = "2018_SCADA.xlsx"
-    else:
         url_data = "https://zenodo.org/records/4017659/files/2019_SCADA.xlsx?download=1"
         f_in = "2019_SCADA.xlsx"
+    else:
+        url_data = "https://zenodo.org/records/4017659/files/2018_SCADA.xlsx?download=1"
+        f_in = "2018_SCADA.xlsx"
 
     download_dir = download_dir if download_dir is not None else get_temp_folder()
     download_dir = os.path.join(download_dir, "BattLeDIM")
